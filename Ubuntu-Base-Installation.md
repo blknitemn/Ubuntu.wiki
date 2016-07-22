@@ -40,7 +40,9 @@ To get the OS to boot to command-line interface by default, there is a couple of
 make the following changes
 
 >GRUB_CMDLINE_LINUX_DEFAULT="" -comment out this line
+
 >GRUB_CMDLINE_LINUX="text" - add the word "text" between the quotes
+
 >GRUB_TERMINAL=console - uncomment this line
 
 >sudo update-grub
