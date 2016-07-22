@@ -33,3 +33,17 @@ After that's done, reboot the box to finalize it.
 
 If you ever want to go into a terminal upon boot, ctl-alt-f1,f2,... does the job.
 
+To get the OS to boot to command-line interface by default, there is a couple of hoops to jump through.
+
+>sudo nano /etc/default/grub
+
+make the following changes
+
+#GRUB_CMDLINE_LINUX_DEFAULT="" -comment out this line like so
+GRUB_CMDLINE_LINUX="text" - add the word "text" between the quotes
+GRUB_TERMINAL=console - uncomment this line
+
+>sudo update-grub
+>sudo systemctl set-default multi-user.target
+
+reboot, default boot should be into command line.  To start the gui
