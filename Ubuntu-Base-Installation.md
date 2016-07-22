@@ -15,9 +15,13 @@ let it run until its finished, then run the following command to confirm the ver
 
 >lsb_release -a
 No LSB modules are available.
+
 Distributor ID: Ubuntu
+
 Description: Ubuntu 16.04.1 LTS
+
 Release: 16.04
+
 Codename: xenial
 
 Next I am going to install the GUI interface
