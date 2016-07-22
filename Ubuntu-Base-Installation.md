@@ -50,3 +50,4 @@ make the following changes
 >sudo systemctl set-default multi-user.target
 
 reboot, default boot should be into command line.  To start the gui
+>sudo service lightdm start
