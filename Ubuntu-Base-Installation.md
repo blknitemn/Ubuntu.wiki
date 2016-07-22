@@ -46,6 +46,7 @@ make the following changes
 >GRUB_TERMINAL=console - uncomment this line
 
 >sudo update-grub
+
 >sudo systemctl set-default multi-user.target
 
 reboot, default boot should be into command line.  To start the gui
